@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_order_form_project_pole" model="ir.ui.view">
+        <field name="name">sale.order.form.project.pole</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//group[@name='sales_person']/field[@name='tag_ids']"
+                position="after"
+            >
+                <field name="project_pole_required" invisible="1" />
+                <field
+                    name="project_pole_ids"
+                    widget="many2many_tags"
+                    options="{'no_create': True, 'no_create_edit': True}"
+                    attrs="{'required': [('project_pole_required', '=', True)]}"
+                />
+            </xpath>
+        </field>
+    </record>
+    <record id="view_order_search_project_pole" model="ir.ui.view">
+        <field name="name">sale.order.search.project.pole</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter" />
+        <field name="arch" type="xml">
+            <field name="analytic_account_id" position="after">
+                <field name="project_pole_ids" />
+            </field>
+            <xpath expr="//group[@expand='0']" position="inside">
+                <filter
+                    string="Poles"
+                    name="group_by_project_pole"
+                    context="{'group_by': 'project_pole_ids'}"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
