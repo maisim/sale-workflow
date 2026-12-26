@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="view_order_form_project_type" model="ir.ui.view">
+        <field name="name">sale.order.form.project.type</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//group[@name='sales_person']/field[@name='tag_ids']"
+                position="after"
+            >
+                <field name="project_type_required" invisible="1" />
+                <field
+                    name="project_type_ids"
+                    widget="many2many_tags"
+                    options="{'no_create': True, 'no_create_edit': True}"
+                    attrs="{'required': [('project_type_required', '=', True)]}"
+                />
+            </xpath>
+        </field>
+    </record>
+    <record id="view_order_search_project_type" model="ir.ui.view">
+        <field name="name">sale.order.search.project.type</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter" />
+        <field name="arch" type="xml">
+            <field name="analytic_account_id" position="after">
+                <field name="project_type_ids" />
+            </field>
+            <xpath expr="//group[@expand='0']" position="inside">
+                <filter
+                    string="Project Types"
+                    name="group_by_project_type"
+                    context="{'group_by': 'project_type_ids'}"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>
