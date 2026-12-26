@@ -1,0 +1,101 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_crm_project_pole
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Simon Maillard <simon@ogesta.fr>\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. module: sale_crm_project_pole
+#. odoo-python
+#: code:addons/sale_crm_project_pole/models/project_pole_mixin.py:0
+#, python-format
+msgid "At least one project pole is required on %(model)s."
+msgstr "Au moins un pôle de projet est obligatoire sur %(model)s."
+
+#. module: sale_crm_project_pole
+#: model:ir.model,name:sale_crm_project_pole.model_res_company
+msgid "Companies"
+msgstr "Sociétés"
+
+#. module: sale_crm_project_pole
+#: model:ir.model,name:sale_crm_project_pole.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: sale_crm_project_pole
+#: model:ir.model,name:sale_crm_project_pole.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr "Piste/Opportunité"
+
+#. module: sale_crm_project_pole
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_crm_lead__project_pole_ids
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_project_pole_mixin__project_pole_ids
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_sale_order__project_pole_ids
+#: model_terms:ir.ui.view,arch_db:sale_crm_project_pole.crm_lead_view_search_project_pole
+#: model_terms:ir.ui.view,arch_db:sale_crm_project_pole.view_order_search_project_pole
+msgid "Poles"
+msgstr "Pôles"
+
+#. module: sale_crm_project_pole
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_crm_lead__project_pole_required
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_project_pole_mixin__project_pole_required
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_sale_order__project_pole_required
+msgid "Poles Required"
+msgstr "Pôles obligatoires"
+
+#. module: sale_crm_project_pole
+#: model_terms:ir.ui.view,arch_db:sale_crm_project_pole.crm_lead_view_form_project_pole
+msgid "Project Pole"
+msgstr "Pôle de projet"
+
+#. module: sale_crm_project_pole
+#: model:ir.model,name:sale_crm_project_pole.model_project_pole_mixin
+msgid "Project Pole Mixin"
+msgstr "Mixin de pôle de projet"
+
+#. module: sale_crm_project_pole
+#. odoo-python
+#: code:addons/sale_crm_project_pole/models/project_pole_mixin.py:0
+#, python-format
+msgid "Project poles must belong to the record company."
+msgstr ""
+"Les pôles de projet doivent appartenir à la société de l'enregistrement."
+
+#. module: sale_crm_project_pole
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_res_company__project_pole_required
+#: model:ir.model.fields,field_description:sale_crm_project_pole.field_res_config_settings__project_pole_required
+msgid "Require Project Poles"
+msgstr "Pôles de projet obligatoires"
+
+#. module: sale_crm_project_pole
+#: model_terms:ir.ui.view,arch_db:sale_crm_project_pole.res_config_settings_view_form_project_pole
+msgid ""
+"Require at least one pole on new opportunities,\n"
+"                                quotations and invoices"
+msgstr ""
+"Exiger au moins un pôle sur les nouvelles opportunités, les devis et les "
+"factures"
+
+#. module: sale_crm_project_pole
+#: model:ir.model.fields,help:sale_crm_project_pole.field_res_company__project_pole_required
+#: model:ir.model.fields,help:sale_crm_project_pole.field_res_config_settings__project_pole_required
+msgid ""
+"Require at least one project pole on new opportunities, quotations and "
+"invoices."
+msgstr ""
+"Exiger au moins un pôle de projet sur les nouvelles opportunités, les devis "
+"et les factures."
+
+#. module: sale_crm_project_pole
+#: model:ir.model,name:sale_crm_project_pole.model_sale_order
+msgid "Sales Order"
+msgstr "Commande client"
