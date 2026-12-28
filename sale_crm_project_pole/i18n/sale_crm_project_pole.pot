@@ -52,11 +52,6 @@ msgid "Poles Required"
 msgstr ""
 
 #. module: sale_crm_project_pole
-#: model_terms:ir.ui.view,arch_db:sale_crm_project_pole.crm_lead_view_form_project_pole
-msgid "Project Pole"
-msgstr ""
-
-#. module: sale_crm_project_pole
 #: model:ir.model,name:sale_crm_project_pole.model_project_pole_mixin
 msgid "Project Pole Mixin"
 msgstr ""

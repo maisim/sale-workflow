@@ -5,20 +5,17 @@
         <field name="model">crm.lead</field>
         <field name="inherit_id" ref="crm.crm_lead_view_form" />
         <field name="arch" type="xml">
-            <xpath expr="//notebook" position="before">
-                <group
-                    string="Project Pole"
-                    name="project_pole"
-                    attrs="{'invisible': [('type', '=', 'lead')]}"
-                >
-                    <field name="project_pole_required" invisible="1" />
-                    <field
-                        name="project_pole_ids"
-                        widget="many2many_tags"
-                        options="{'no_create': True, 'no_create_edit': True}"
-                        attrs="{'required': [('project_pole_required', '=', True)]}"
-                    />
-                </group>
+            <xpath
+                expr="//group[not(@name)][field[@name='user_id']][field[@name='tag_ids']]/field[@name='tag_ids']"
+                position="after"
+            >
+                <field name="project_pole_required" invisible="1" />
+                <field
+                    name="project_pole_ids"
+                    widget="many2many_tags"
+                    options="{'no_create': True, 'no_create_edit': True}"
+                    attrs="{'required': [('project_pole_required', '=', True)]}"
+                />
             </xpath>
         </field>
     </record>
