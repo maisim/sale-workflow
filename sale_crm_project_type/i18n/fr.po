@@ -37,11 +37,6 @@ msgid "Lead/Opportunity"
 msgstr "Piste/Opportunité"
 
 #. module: sale_crm_project_type
-#: model_terms:ir.ui.view,arch_db:sale_crm_project_type.crm_lead_view_form_project_type
-msgid "Project Type"
-msgstr "Type de projet"
-
-#. module: sale_crm_project_type
 #: model:ir.model,name:sale_crm_project_type.model_project_type_mixin
 msgid "Project Type Mixin"
 msgstr "Mixin de type de projet"
